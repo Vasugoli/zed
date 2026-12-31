@@ -75,6 +75,7 @@ mod markdown_actions;
 mod navigation;
 mod rewrap;
 mod selection;
+mod split_join;
 
 pub(crate) use actions::*;
 pub use clipboard::ClipboardSelection;
